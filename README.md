@@ -1,4 +1,4 @@
-![Craig Burke — Software Developer Banner] <img width="2172" height="724" alt="Craig Burke Neon Developer Portfolio__002" src="https://github.com/user-attachments/assets/eeebf394-a79d-4a96-a1e8-ee5a88367c88" />
+<img width="2172" height="724" alt="Craig Burke Neon Developer Portfolio__002" src="https://github.com/user-attachments/assets/eeebf394-a79d-4a96-a1e8-ee5a88367c88" />
 
 # Hey, I'm Craig! 👋
 
